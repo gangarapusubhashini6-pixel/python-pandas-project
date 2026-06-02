@@ -1,0 +1,3 @@
+Pandas CSV Reader and Basic Data Analysis
+
+This project is developed using Python and the Pandas library to perform basic data analysis on a CSV file. The program reads data from a CSV file and stores it in a DataFrame. It displays the first and last records, checks data types, and generates summary statistics such as mean, median, minimum, maximum, and count. Users can filter rows based on conditions, select specific columns, and extract subsets of data. The processed data can be saved to a new CSV file for future use. This project demonstrates how Pandas simplifies data handling, analysis, and management, making it a useful tool for working with structured datasets efficiently.
